@@ -16,9 +16,9 @@ Menü nennen ihn).
 - **Git nach `C:\Source\CLAUDE.md`:** Claude committet (Autor
   `227780975+n-brand@users.noreply.github.com`, ist lokal gesetzt), pusht
   aber nie selbst. Nach jedem Commit den Push-Befehl angeben:
-  `git -C C:\Source\StrategieSpiel push`.
+  `git -C C:\Source\Spiele\StrategieSpiel push`.
 - **Nichts aus Polytopia übernehmen:** keine Grafiken, Töne, Daten, Texte
-  oder Namen aus dem Original (`C:\Source\Anker Games\Polytopia` nur zum
+  oder Namen aus dem Original (`C:\Source\Archiv\Anker Games\Polytopia` nur zum
   Anschauen). Eigene Namen (Nordlinge, Steinvolk, Ebenenreich,
   Sandreiter), eigene Grafik, eigene Töne.
 - **Handy zuerst:** Grund-CSS gilt fürs Handy hochkant, darunter Handy quer
@@ -30,17 +30,17 @@ Menü nennen ihn).
 ## Starten und Testen
 
 ```powershell
-node C:\Source\StrategieSpiel\server.js
+node C:\Source\Spiele\StrategieSpiel\server.js
 ```
 
 → http://localhost:4178
 
 ```powershell
-npm --prefix C:\Source\StrategieSpiel test
+npm --prefix C:\Source\Spiele\StrategieSpiel test
 ```
 
 ```powershell
-node C:\Source\StrategieSpiel\tools\sim.mjs
+node C:\Source\Spiele\StrategieSpiel\tools\sim.mjs
 ```
 
 `sim.mjs` lässt Computer gegeneinander spielen und prüft Regel-Invarianten
